@@ -1,0 +1,10 @@
+{
+  "parser": "@babel/eslint-parser",
+  "env": {
+    "browser": true,
+    "jest": true
+  },
+  "rules": {
+    "no-unused-vars": "warn"
+  }
+}
